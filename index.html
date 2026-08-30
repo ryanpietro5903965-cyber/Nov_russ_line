@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c070e">
+<title>MENU ♡</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/state.js"></script>
+<script defer src="js/audio.js"></script>
+<script defer src="js/fx.js"></script>
+<script defer src="js/content.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<div id="stars"></div><div id="hearts"></div>
+<main id="app">
+<section id="start" class="view active"><div class="panel hero"><div class="label">um cantinho só nosso</div><div class="heart">♥</div><h1>Oi, mozin<span>primeiramente...</span></h1><p>antes de você sair clicando em tudo, eu quero saber umas coisinhas sobre como você está agora :3</p><button id="enter" class="btn primary">entrar ♡</button><button id="resume" class="btn ghost hidden">continuar de onde parei</button></div></section>
+<section id="checkin" class="view"><div class="panel"><div class="progress-row"><span id="ckstep"></span><div class="bar"><i id="ckbar"></i></div></div><div id="ckbody"></div><div class="actions"><button id="ckback" class="btn ghost">voltar</button><button id="cknext" class="btn primary">continuar</button></div></div></section>
+<section id="menu" class="view"><div class="app"><header><div><div class="label">bem-vinda</div><h2>MENU</h2></div><button id="music" class="icon">♫</button></header><div id="context" class="context"></div><div class="grid">
+<button class="menu-card" data-route="moment"><span>🌙</span><b>momento</b><small>como você tá agora</small></button>
+<button class="menu-card" data-route="letters"><span>💌</span><b>cartinhas</b><small>algumas palavras</small></button>
+<button class="menu-card" data-route="questions"><span>🎲</span><b>perguntinhas</b><small>uma diferente toda vez</small></button>
+<button class="menu-card" data-route="music"><span>🎵</span><b>trilha</b><small>8-bit ♫</small></button>
+<button class="menu-card" data-route="secrets"><span>🔐</span><b>segredos</b><small><em id="scount">0</em> encontrados</small></button>
+<button class="menu-card" data-route="games"><span>🎮</span><b>cantinho</b><small>coisinhas pra brincar</small></button>
+<button class="menu-card wide" data-route="story"><span>📖</span><b>nossa história</b><small>um pedacinho do que foi ficando especial</small></button>
+<button class="menu-card wide mystery" data-route="surprise"><span>✦</span><b>surpresa</b><small>você nunca sabe o que vem</small></button>
+</div><div class="stats"><div><b id="visits">0</b><small>visitas</small></div><div><b id="qs">0</b><small>perguntas</small></div><div><b id="ls">0</b><small>cartas</small></div><div><b id="as">0</b><small>conquistas</small></div></div></div></section>
+<section id="dynamic" class="view"><div class="panel"><button class="back">← menu</button><div id="dyn"></div></div></section>
+</main><div id="toast"></div><div id="modal" class="modal-root"></div>
+</body></html>
